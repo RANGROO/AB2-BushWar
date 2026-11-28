@@ -174641,6 +174641,104 @@
     <string name="value" value="0" />
     <string name="comment" value="CUBA reported Sagger groundteam December1975 only. EdwardGeorge BristolPhD2001 printed231 explicitlynames CubanSaggercrews atBridge14 12December; printed229 footnote119 reliesonAllport andwarnsofbias, moderate secondary attribution, notindependent crewledger. NativeAT3a/9M14 weapon153/ammo430 chosen as explicit basicSagger GAMEPLAY REPRESENTATIVE; exactCuban9M14mark/warhead/penetration NOTidentified, no enhancedAT3b/c/modernTECA claimed. Three men/fourmissiles/threeAKfamilyrifles120roundseach/sixhandgrenades/onesmokeScreen are native technical/gameallocations, NOT historicalissue/TOE. Singleattachment/no inventedtwoteamsection/platoonHQ/radio/veterancybonus. Full2168visible nationalcrew+nativeweapon; representativeplainolivecap/fieldclothing/retainedbeltpackpouchcanteenspadefamilies, exactoperatorissue unknown. ExistingDecember1975nationalmovingfamily retained. Native123body/controller contactgeometrypairs retained, notzeropenetration. Freshnative32art proof only; shader/movement/fire/wireguidance andengine acceptance NOTclaimed. NativeextraRPG7/PG7V slot REMOVED: no CubanSaggerteam RPGload is evidenced; generic smokeScreens1 retained only as nativegameallocation. V7comment mistook weapon214/ammo289 forsmoke; originalstockinspection proves RPG7/HEAT, correctedbeforeintegration. Naming note: previous label Sagger Team (reported Dec75). Remove reported/source/event qualifier; source qualification moves to the comment Existing historical, model and equipment qualifications above remain applicable." />
   </section>
+  <section name="2452">
+    <string name="name" value="Malyutka Team" />
+    <string name="unitType" value="UNIT_TYPE_UNDEFINED" />
+    <string name="infantry3DWeapon" value="su_malyutka" />
+    <string name="infantry3DWreck" value="su_malyutka" />
+    <string name="infantry3DTowed" value="" />
+    <string name="infantry3DCrew1" value="fapla_malyutka_gunner" />
+    <string name="infantry3DCrew2" value="" />
+    <string name="spriteIconNatoFriend" value="friend_infantry_at" />
+    <string name="spriteIconNatoFriendPlow" value="" />
+    <string name="spriteIconNatoHostile" value="hostile_at" />
+    <string name="spriteIconNatoHostilePlow" value="" />
+    <string name="spritePhoto" value="" />
+    <string name="defiladeSprite" value="DEFILADE_SPRITE_REC" />
+    <string name="weapon1Type" value="153" />
+    <string name="weapon1Num" value="1" />
+    <string name="weapon1Casualties" value="WEAPON_LOSE_NO" />
+    <string name="weapon1FireWhileButtoned" value="TRUE" />
+    <string name="weapon1LimitedElevation" value="FALSE" />
+    <string name="weapon1In" value="HULL" />
+    <string name="weapon1ReadyAmmo" value="0" />
+    <string name="weapon1Ammo1Type" value="430" />
+    <string name="weapon1Ammo1NumPerWeapon" value="4" />
+    <string name="weapon2Type" value="1" />
+    <string name="weapon2Num" value="3" />
+    <string name="weapon2Casualties" value="WEAPON_LOSE_YES" />
+    <string name="weapon2FireWhileButtoned" value="TRUE" />
+    <string name="weapon2LimitedElevation" value="FALSE" />
+    <string name="weapon2In" value="HULL" />
+    <string name="weapon2ReadyAmmo" value="0" />
+    <string name="weapon2Ammo1Type" value="6" />
+    <string name="weapon2Ammo1NumPerWeapon" value="120" />
+    <string name="weapon3Type" value="56" />
+    <string name="weapon3Num" value="1" />
+    <string name="weapon3Casualties" value="WEAPON_LOSE_AMMO" />
+    <string name="weapon3FireWhileButtoned" value="TRUE" />
+    <string name="weapon3LimitedElevation" value="FALSE" />
+    <string name="weapon3In" value="HULL" />
+    <string name="weapon3ReadyAmmo" value="0" />
+    <string name="weapon3Ammo1Type" value="233" />
+    <string name="weapon3Ammo1NumPerWeapon" value="6" />
+    <string name="weapon4Type" value="0" />
+    <string name="weapon4Num" value="0" />
+    <string name="weapon4Casualties" value="WEAPON_LOSE_AMMO" />
+    <string name="weapon4FireWhileButtoned" value="TRUE" />
+    <string name="weapon4LimitedElevation" value="FALSE" />
+    <string name="weapon4In" value="HULL" />
+    <string name="weapon4ReadyAmmo" value="0" />
+    <string name="weapon4Ammo1Type" value="0" />
+    <string name="weapon4Ammo1NumPerWeapon" value="0" />
+    <string name="menMax" value="3" />
+    <string name="menToMove" value="2" />
+    <string name="infantryVulnerability" value="0" />
+    <string name="hullFrontArmor" value="0.0,0.0,0.0,ARMOR_FACETYPE_NONE" />
+    <string name="hullSideArmor" value="0.0,0.0,0.0,ARMOR_FACETYPE_NONE" />
+    <string name="hullRearArmor" value="0.0,0.0,0.0,ARMOR_FACETYPE_NONE" />
+    <string name="turretFrontArmor" value="0.0,0.0,0.0,ARMOR_FACETYPE_NONE" />
+    <string name="turretSideArmor" value="0.0,0.0,0.0,ARMOR_FACETYPE_NONE" />
+    <string name="turretRearArmor" value="0.0,0.0,0.0,ARMOR_FACETYPE_NONE" />
+    <string name="topArmor" value="0.0,0.0,0.0,ARMOR_FACETYPE_NONE" />
+    <string name="survivability" value="SURV_INF" />
+    <string name="visibility" value="VISIB_INF" />
+    <string name="maxSpeed" value="2.0" />
+    <string name="maxSpeedReverse" value="0.0" />
+    <string name="acceleration" value="2.0" />
+    <string name="turnRate" value="30.0" />
+    <string name="turretTraverseRate" value="0.0" />
+    <string name="enableTurretScanning" value="FALSE" />
+    <string name="twoPlaneStabilization" value="FALSE" />
+    <string name="offroadMobility" value="100.0" />
+    <string name="engineer" value="FALSE" />
+    <string name="hasPlow" value="FALSE" />
+    <string name="smokeGenerator" value="FALSE" />
+    <string name="smokeScreens" value="1" />
+    <string name="hullLength" value="0.0" />
+    <string name="hullWidth" value="0.0" />
+    <string name="hullHeight" value="0.0" />
+    <string name="turretLength" value="0.0" />
+    <string name="turretWidth" value="0.0" />
+    <string name="turretHeight" value="0.0" />
+    <string name="isPassenger" value="TRUE" />
+    <string name="isTransport" value="FALSE" />
+    <string name="vehicle" value="FALSE" />
+    <string name="tracked" value="FALSE" />
+    <string name="wheeled" value="FALSE" />
+    <string name="turret" value="FALSE" />
+    <string name="fortification" value="FALSE" />
+    <string name="gun" value="FALSE" />
+    <string name="mortar" value="FALSE" />
+    <string name="canCookOff" value="FALSE" />
+    <string name="NBCProtection" value="FALSE" />
+    <string name="radarMaxRange" value="0" />
+    <string name="radarMinAltitude" value="0" />
+    <string name="commIgnoreTurret" value="FALSE" />
+    <string name="moveSoundID" value="0" />
+    <string name="value" value="0" />
+    <string name="comment" value="Representative FAPLA dismounted antitank attachment, Aug 1987 to Sep 1991. Morris, Flying Columns, pp. 18-19, lists Sagger or B-10 in 1987 FAPLA battalion antitank platoons. George records Sagger fire at Tumpo in March 1988 without identifying the launcher mount or exact operators. DIA March 1985 summary p. 11 lists AT-3 in the Angolan inventory at the October 1984 cutoff. Continuous availability, dismounted mount and exact subvariant are inferred. The three-man team and ammunition allocation follow the existing game representative. Stock launcher and shared fitted operator geometry with a separate FAPLA resource and existing national atlas." />
+  </section>
   <section name="2144">
     <string name="name" value="75mm Recoilless Team" />
     <string name="unitType" value="UNIT_TYPE_UNDEFINED" />

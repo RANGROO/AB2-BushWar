@@ -12345,6 +12345,16 @@
   <texture name="fapla_mg_gunner_1979_ss" file="3d\infantry\fa\fapla_mg_gunner_1979_s.png" />
   <texture name="fapla_mg_gunner_1979_sw" file="3d\infantry\fa\fapla_mg_gunner_1979_s.png" />
   <texture name="fapla_mg_gunner_1979_sd" file="3d\infantry\fa\fapla_mg_gunner_1979_s.png" />
+  <string name="fapla_malyutka_gunner_m" value="3d\infantry\cu\cu_malyutka_gunner.dae" />
+  <texture name="fapla_malyutka_gunner_ds" file="3d\infantry\fa\fapla_mg_gunner_1979_ds.png" />
+  <texture name="fapla_malyutka_gunner_dw" file="3d\infantry\fa\fapla_mg_gunner_1979_ds.png" />
+  <texture name="fapla_malyutka_gunner_dd" file="3d\infantry\fa\fapla_mg_gunner_1979_ds.png" />
+  <texture name="fapla_malyutka_gunner_ns" file="3d\infantry\fa\fapla_mg_gunner_1979_n.png" />
+  <texture name="fapla_malyutka_gunner_nw" file="3d\infantry\fa\fapla_mg_gunner_1979_n.png" />
+  <texture name="fapla_malyutka_gunner_nd" file="3d\infantry\fa\fapla_mg_gunner_1979_n.png" />
+  <texture name="fapla_malyutka_gunner_ss" file="3d\infantry\fa\fapla_mg_gunner_1979_s.png" />
+  <texture name="fapla_malyutka_gunner_sw" file="3d\infantry\fa\fapla_mg_gunner_1979_s.png" />
+  <texture name="fapla_malyutka_gunner_sd" file="3d\infantry\fa\fapla_mg_gunner_1979_s.png" />
   <string name="za_infantry_kd_1965" value="3d\infantry\animated\za_kd_1965\" />
   <string name="za_centurion_crew_1965_m" value="3d\vehicle\za\centurion_crew_1965.dae" />
   <texture name="za_centurion_crew_1965_ds" file="3d\vehicle\za\centurion_crew_1965_ds.png" />

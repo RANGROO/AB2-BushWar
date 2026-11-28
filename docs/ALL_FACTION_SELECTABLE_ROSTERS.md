@@ -619,7 +619,7 @@ No selectable flights are configured for this faction.
 
 ## MPLA FAPLA and FAA
 
-Jan 1965 to Dec 1994. 135 ground formations and 16 flight options.
+Jan 1965 to Dec 1994. 136 ground formations and 16 flight options.
 
 ### Infantry and scouts
 
@@ -780,6 +780,7 @@ Jan 1965 to Dec 1994. 135 ground formations and 16 flight options.
 | 76mm Direct Gun Team | 1 x 76mm ZiS-3 Direct Gun (6 men) | Jan 1975 to Dec 1994 |
 | FAPLA 76mm Direct Gun Section | 1 x FAPLA Command Team (4 men); 2 x 76mm ZiS-3 Direct Gun (6 men) | Jan 1975 to Sep 1991 |
 | FAPLA B-10 Section | 2 x FAPLA B-10 Recoilless Rifle (4 men) | Jan 1980 to Dec 1988 |
+| Malyutka Team | 1 x Malyutka Team (3 men) | Aug 1987 to Sep 1991 |
 | FAA 76mm Direct Gun Section | 1 x FAA Command Team (4 men); 2 x 76mm ZiS-3 Direct Gun (6 men) | Oct 1991 to Dec 1994 |
 
 ### Air defence
