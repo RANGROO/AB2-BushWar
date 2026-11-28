@@ -5647,6 +5647,7 @@
     <string name="formation159" value="3940,1974,8,1975,11,100" />
     <string name="formation160" value="3941,1975,11,1988,4,100" />
     <string name="formation161" value="3942,1991,10,1994,12,100" />
+    <string name="formation162" value="3943,1987,8,1991,9,100" />
   </section>
   <section name="15">
     <string name="name" value="Rhodesia" />

@@ -8,3 +8,7 @@ No gameplay content, stats or artwork was changed during repository preparation.
 
 Custom maps and scenery remain excluded. The sole Fort Irwin diagnostic scenario is preserved. The existing Workshop item is 3823850809; this local preparation does not change that upload, its visibility or the current game installation.
 
+
+## Pending Workshop update
+
+MPLA / FAPLA gains one dismounted Malyutka Team from August 1987 through September 1991. This is a representative availability window. The team uses the stock launcher and existing fitted operator geometry with FAPLA textures. Cuba's December 1975 Sagger Team retains its existing model and availability.

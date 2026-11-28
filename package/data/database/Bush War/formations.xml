@@ -55288,6 +55288,19 @@
     <string name="unit1Radio" value="FALSE" />
     <string name="comment" value="CUBA reported Sagger groundteam December1975 only. EdwardGeorge BristolPhD2001 printed231 explicitlynames CubanSaggercrews atBridge14 12December; printed229 footnote119 reliesonAllport andwarnsofbias, moderate secondary attribution, notindependent crewledger. NativeAT3a/9M14 weapon153/ammo430 chosen as explicit basicSagger GAMEPLAY REPRESENTATIVE; exactCuban9M14mark/warhead/penetration NOTidentified, no enhancedAT3b/c/modernTECA claimed. Three men/fourmissiles/threeAKfamilyrifles120roundseach/sixhandgrenades/onesmokeScreen are native technical/gameallocations, NOT historicalissue/TOE. Singleattachment/no inventedtwoteamsection/platoonHQ/radio/veterancybonus. Full2168visible nationalcrew+nativeweapon; representativeplainolivecap/fieldclothing/retainedbeltpackpouchcanteenspadefamilies, exactoperatorissue unknown. ExistingDecember1975nationalmovingfamily retained. Native123body/controller contactgeometrypairs retained, notzeropenetration. Freshnative32art proof only; shader/movement/fire/wireguidance andengine acceptance NOTclaimed. NativeextraRPG7/PG7V slot REMOVED: no CubanSaggerteam RPGload is evidenced; generic smokeScreens1 retained only as nativegameallocation. V7comment mistook weapon214/ammo289 forsmoke; originalstockinspection proves RPG7/HEAT, correctedbeforeintegration. Naming note: previous label Sagger Team (reported Dec75). Remove reported/source/event qualifier; source qualification moves to the comment Existing historical, model and equipment qualifications above remain applicable." />
   </section>
+  <section name="3943">
+    <string name="name" value="Malyutka Team" />
+    <string name="sprite" value="atgroup1" />
+    <string name="type" value="GROUPTYPE_AT_STATIC" />
+    <string name="isCompany" value="FALSE" />
+    <string name="isInfantryHQ" value="FALSE" />
+    <string name="isVehicleHQ" value="FALSE" />
+    <string name="moraleMod" value="0" />
+    <string name="trainingMod" value="0" />
+    <string name="unit1Type" value="2452" />
+    <string name="unit1Radio" value="FALSE" />
+    <string name="comment" value="Representative FAPLA dismounted antitank attachment, Aug 1987 to Sep 1991. Morris, Flying Columns, pp. 18-19, lists Sagger or B-10 in 1987 FAPLA battalion antitank platoons. George records Sagger fire at Tumpo in March 1988 without identifying the launcher mount or exact operators. DIA March 1985 summary p. 11 lists AT-3 in the Angolan inventory at the October 1984 cutoff. Continuous availability, dismounted mount and exact subvariant are inferred. The three-man team and ammunition allocation follow the existing game representative. Stock launcher and shared fitted operator geometry with a separate FAPLA resource and existing national atlas." />
+  </section>
   <section name="3175">
     <string name="name" value="75mm Recoilless Team" />
     <string name="sprite" value="atgroup1" />
